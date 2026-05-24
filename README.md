@@ -13,13 +13,13 @@ Viskuma transforme la technique en magie pour que vous puissiez vous concentrer 
 
 ## Déploiement Netlify
 
-Le dépôt est prêt pour un déploiement statique sur Netlify via le fichier `/tmp/workspace/EmericHo/Viskuma/netlify.toml`.
+Le dépôt est prêt pour un déploiement statique sur Netlify via le fichier `netlify.toml`.
 
 Étapes rapides :
 
 1. Connectez votre compte GitHub à Netlify.
 2. Importez le dépôt `EmericHo/Viskuma`.
-3. Laissez les réglages par défaut (le `publish` est déjà configuré sur `.`).
+3. Laissez les réglages par défaut (le `publish` est déjà configuré sur `public`).
 4. Lancez le déploiement.
 
-Netlify servira automatiquement `/tmp/workspace/EmericHo/Viskuma/index.html` comme page d'accueil.
+Netlify servira automatiquement `public/index.html` comme page d'accueil.
