@@ -10,3 +10,16 @@ Viskuma est une application web dynamique conçue pour booster la production des
 - **Interface intuitive** : un tableau de bord unique pour générer vos liens d'overlay, configurer vos alertes et piloter vos outils, le tout conçu pour être léger et parfaitement intégré à votre configuration OBS.
 
 Viskuma transforme la technique en magie pour que vous puissiez vous concentrer sur l'essentiel : votre communauté et votre contenu.
+
+## Déploiement Netlify
+
+Le dépôt est prêt pour un déploiement statique sur Netlify via le fichier `/tmp/workspace/EmericHo/Viskuma/netlify.toml`.
+
+Étapes rapides :
+
+1. Connectez votre compte GitHub à Netlify.
+2. Importez le dépôt `EmericHo/Viskuma`.
+3. Laissez les réglages par défaut (le `publish` est déjà configuré sur `.`).
+4. Lancez le déploiement.
+
+Netlify servira automatiquement `/tmp/workspace/EmericHo/Viskuma/index.html` comme page d'accueil.
